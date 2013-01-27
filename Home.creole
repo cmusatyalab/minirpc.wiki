@@ -6,7 +6,7 @@ miniRPC is a remote procedure call library which works on top of TCP and other s
 
 miniRPC is no longer maintained.
 
-The latest version is '''0.3.3''', released September 3, 2010.
+The latest version is **0.3.3**, released September 3, 2010.
 
 == Features ==
 
