@@ -23,4 +23,55 @@ The latest version is **0.3.3**, released September 3, 2010.
 
 == License ==
 
-miniRPC is released under the GNU Lesser General Public License, version 2.1.
+miniRPC is released under the GNU [[Lesser General Public License, version 2.1|https://raw.github.com/cmusatyalab/minirpc/master/COPYING]].
+
+== Documentation ==
+
+Documentation is available for the following releases:
+
+ * [[Stable|http://minirpc.cs.cmu.edu/doc/stable]] (0.3.3)
+
+== Download ==
+
+=== Development repository ===
+
+The miniRPC source code repository is [[available on GitHub|https://github.com/cmusatyalab/minirpc]].
+
+=== Source tarballs ===
+
+Source code is available for the following releases: ([[ChangeLog|https://raw.github.com/cmusatyalab/minirpc/master/CHANGES]])
+
+ * [[0.3.3|http://minirpc.cs.cmu.edu/download/minirpc-0.3.3.tar.gz]] ([[sha1|http://minirpc.cs.cmu.edu/download/minirpc-0.3.3.tar.gz.sha1]]) ([[sig|http://minirpc.cs.cmu.edu/download/minirpc-0.3.3.tar.gz.sig]])
+ * [[0.3.2|http://minirpc.cs.cmu.edu/download/minirpc-0.3.2.tar.gz]] ([[sha1|http://minirpc.cs.cmu.edu/download/minirpc-0.3.2.tar.gz.sha1]]) ([[sig|http://minirpc.cs.cmu.edu/download/minirpc-0.3.2.tar.gz.sig]])
+ * [[0.3.1|http://minirpc.cs.cmu.edu/download/minirpc-0.3.1.tar.gz]] ([[sha1|http://minirpc.cs.cmu.edu/download/minirpc-0.3.1.tar.gz.sha1]]) ([[sig|http://minirpc.cs.cmu.edu/download/minirpc-0.3.1.tar.gz.sig]])
+ * [[0.3|http://minirpc.cs.cmu.edu/download/minirpc-0.3.tar.gz]] ([[sha1|http://minirpc.cs.cmu.edu/download/minirpc-0.3.tar.gz.sha1]]) ([[sig|http://minirpc.cs.cmu.edu/download/minirpc-0.3.tar.gz.sig]])
+ * [[0.2a|http://minirpc.cs.cmu.edu/download/minirpc-0.2a.tar.gz]] ([[sha1|http://minirpc.cs.cmu.edu/download/minirpc-0.2a.tar.gz.sha1]]) ([[sig|http://minirpc.cs.cmu.edu/download/minirpc-0.2a.tar.gz.sig]])
+
+Releases are signed with the miniRPC GPG key:
+
+{{{
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+Version: GnuPG v1.4.6 (GNU/Linux)
+
+mQGiBEghsnARBADOyPaFGZvs4tx+U8MxxUasF7inbLigxaWDSCc5tZ2CZ6BdHLuj
+9le73VWgAG1gHdJqLmCNZyCtSg9yDBD58+ek+4XFxC2lDgDYl51HCixnhvBhD25u
+w2tshqHd7Zkkqgg+B/T2m4Xj9fyURr/eq7/KDHw5H2iAeuGCgGLwW3SmYwCg2/G/
+qnoLKA9DEPgUdziA77zPW3ED/3Zab8kbUZVj9R0+gpJv0/XstF/Sgvhn1+rlgCzA
+aaC7aj5zlCoilCiuN4ufjao0Mdj/LNrQ4sPkDtTnRQFHnpEOp8xo14OALDl0nJKR
+3ckPEDGWevozsN+RphTOtqpdDywoCRxO1jkMkfZ1rqk5PMg2Y1OoGYex0fOY5Y0e
+rd4VA/9EgGIGMKoZaPHIjPJ3RPrYFl52a+N8liAgiwZzMsMI/Kws+dWCn5/1zarB
+ruRSrA8Cue+iuxjAQ/lE5CE7dIsZSIPxFc3lBFjmjZz0kkV+MNYBaL2yUFyido0F
+1Eig9CZX6ig94XuFZGUM99irmcCXraWPsGPlLESeZFQRVBuZibQcbWluaVJQQyA8
+bWluaXJwY0Bjcy5jbXUuZWR1PohmBBMRAgAmBQJIIbJwAhsDBQkJZgGABgsJCAcD
+AgQVAggDBBYCAwECHgECF4AACgkQjL/mlqQyAYdZxQCgrErBsxUiJX8qcYwxMVFD
+Buc/FhQAoLR7Fo6eDdNUBCdZa3f13FEw4H3v
+=+0w3
+-----END PGP PUBLIC KEY BLOCK-----
+}}}
+
+== Mailing Lists ==
+
+The development mailing list for miniRPC is available at <minirpc-devel AT lists.andrew.cmu.edu>.  To combat spam, the list only accepts mail from subscribers.
+
+ * [[Subscribe/unsubscribe|https://lists.andrew.cmu.edu/mailman/listinfo/minirpc-devel]]
+ * [[List archives|http://lists.andrew.cmu.edu/pipermail/minirpc-devel/]]
