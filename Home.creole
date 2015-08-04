@@ -68,10 +68,3 @@ Buc/FhQAoLR7Fo6eDdNUBCdZa3f13FEw4H3v
 =+0w3
 -----END PGP PUBLIC KEY BLOCK-----
 }}}
-
-== Mailing Lists ==
-
-The development mailing list for miniRPC is available at <minirpc-devel AT lists.andrew.cmu.edu>.  To combat spam, the list only accepts mail from subscribers.
-
- * [[Subscribe/unsubscribe|https://lists.andrew.cmu.edu/mailman/listinfo/minirpc-devel]]
- * [[List archives|http://lists.andrew.cmu.edu/pipermail/minirpc-devel/]]
